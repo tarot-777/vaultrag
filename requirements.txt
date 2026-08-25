@@ -1,0 +1,9 @@
+chromadb>=0.5
+requests>=2.31
+
+# Optional, only needed to ingest those file types:
+# pypdf>=4.0        # .pdf
+# python-docx>=1.1  # .docx
+
+# Dev/test only:
+# pytest>=8.0
