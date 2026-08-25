@@ -1,4 +1,4 @@
-chromadb>=0.5
+chromadb>=1.5.9
 requests>=2.31
 
 # Optional, only needed to ingest those file types:

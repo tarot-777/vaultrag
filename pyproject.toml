@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
 dependencies = [
-    "chromadb>=0.5",
+    "chromadb>=1.5.9",
     "requests>=2.31",
 ]
 
